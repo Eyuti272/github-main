@@ -47,3 +47,10 @@ button {
     border: none;
     cursor: pointer;
 }
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
